@@ -3,7 +3,7 @@
     "currentVersion": "10.0.842",
     "minimumVersion": "6.0.0",
     "downloadUrl": "https://raw.githubusercontent.com/maxonedal/Mobile/main/HuManEDGE.ESS.apk",
-    "releaseNotes": "Version 10.0.842 - Build ess-26918-b.1-feature",
+    "releaseNotes": "Version 10.0.842 - Build ess-26919-b.1-",
     "forceUpdate": false
   },
   "ios": {
@@ -13,6 +13,6 @@
     "releaseNotes": "Latest iOS version",
     "forceUpdate": false
   },
-  "lastUpdated": "2026-12-23T00:27:34Z",
-  "buildNumber": "ess-26918-b.1-feature"
+  "lastUpdated": "2026-12-23T00:31:34Z",
+  "buildNumber": "ess-26919-b.1-"
 }
